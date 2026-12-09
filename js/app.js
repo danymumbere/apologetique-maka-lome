@@ -51,9 +51,33 @@ document.addEventListener("DOMContentLoaded", () => {
     const btnCopier = document.getElementById("btn-copier-reponse");
     if (btnCopier) {
         btnCopier.addEventListener("click", () => {
-            navigator.clipboard.writeText("Message partagé depuis Apologétique Maka Lomé");
-            alert("Copié pour WhatsApp !");
+            const texte = "Message partagé depuis Apologétique Maka Lomé";
+            try {
+                navigator.clipboard.writeText(texte).then(() => {
+                    alert("Copié pour WhatsApp !");
+                }).catch(() => {
+                    fallbackCopy(texte);
+                });
+            } catch (e) {
+                fallbackCopy(texte);
+            }
         });
+    }
+
+    function fallbackCopy(text) {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+            document.execCommand("copy");
+            alert("Copié pour WhatsApp !");
+        } catch (err) {
+            alert("Impossible de copier automatiquement. Sélectionnez le texte manuellement.");
+        }
+        document.body.removeChild(textarea);
     }
 
     const btnFavAction = document.getElementById("btn-favori-action");
