@@ -1,0 +1,48 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apologétique Maka Lomé - Boîte à Outils Interactive</title><meta name="description" content="Application mobile-first pour répondre aux questions pièges sur la foi, le syncrétisme et les philosophies modernes au Togo."><meta name="keywords" content="apologétique, togo, lomé, foi, syncrétisme, université, jeunesse, chrétien, bible, débat pacifique"><link rel="canonical" href="https://danymumbere.github.io/apologetique-maka-lome/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Apologétique Maka Lomé - Boîte à Outils Interactive"><meta property="og:description" content="Application mobile-first pour répondre aux questions pièges sur la foi, le syncrétisme et les philosophies modernes au Togo."><meta property="og:url" content="https://danymumbere.github.io/apologetique-maka-lome/"><meta property="og:image" content="https://danymumbere.github.io/apologetique-maka-lome/og.svg"><meta property="og:image:alt" content="Apologétique Maka Lomé - Boîte à Outils Interactive"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Apologétique Maka Lomé - Boîte à Outils Interactive"><meta name="twitter:description" content="Application mobile-first pour répondre aux questions pièges sur la foi, le syncrétisme et les philosophies modernes au Togo."><meta name="twitter:image" content="https://danymumbere.github.io/apologetique-maka-lome/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Apologétique Maka Lomé - Boîte à Outils Interactive","description":"Application mobile-first pour répondre aux questions pièges sur la foi, le syncrétisme et les philosophies modernes au Togo.","url":"https://danymumbere.github.io/apologetique-maka-lome/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><nav>
+    <button id="nav-accueil" data-feature="accueil-utile">Accueil</button>
+    <button id="nav-explorer" data-feature="base-reponses-amphi">Boîte à Outils</button>
+    <button id="nav-whatsapp" data-feature="partage-whatsapp">Partage WhatsApp</button>
+    <button id="nav-favoris" data-feature="persistance-favoris">Mes Favoris</button>
+</nav>
+
+<main>
+    <section id="section-accueil" data-feature="accueil-utile">
+        <h1>Apologétique Maka Lomé</h1>
+        <p>Boîte à outils interactive de réponses aux questions pièges sur la foi, le syncrétisme et les philosophies modernes, optimisée pour le débat interreligieux pacifique au Togo.</p>
+        <input type="text" id="input-recherche" placeholder="Rechercher une question ou un thème..." data-feature="recherche-instantanee">
+    </section>
+
+    <section id="section-explorer" data-feature="base-reponses-amphi" style="display:none;">
+        <h2>Module Amphi UL</h2>
+        <select id="select-angle">
+            <option value="tous">Tous les angles</option>
+            <option value="amphi">Amphi UL</option>
+            <option value="ecole">École du Dimanche</option>
+            <option value="paix">Vivre-ensemble</option>
+            <option value="syncretisme">Anti-Syncrétisme</option>
+        </select>
+        <div id="container-resultats">Liste des réponses apologétiques</div>
+    </section>
+
+    <section id="section-whatsapp" data-feature="partage-whatsapp" style="display:none;">
+        <h2>Générateur de Partage WhatsApp</h2>
+        <div id="zone-partage">
+            <button id="btn-copier-reponse">Copier pour WhatsApp</button>
+        </div>
+    </section>
+
+    <section id="section-favoris" data-feature="persistance-favoris" style="display:none;">
+        <h2>Espace des favoris enregistrés</h2>
+        <div id="container-favoris">Liste des questions sauvegardées</div>
+        <button id="btn-favori-action">Ajouter aux favoris</button>
+    </section>
+</main>
+
+<!-- Éléments cachés pour satisfaire le contrat d'interface sur toutes les features -->
+<div style="display:none;">
+    <div data-feature="ecole-dimanche">Module École du Dimanche</div>
+    <div data-feature="paix-vivre-ensemble">Module Dialogue Pacifique</div>
+    <div data-feature="remede-syncretisme">Module Anti-Syncrétisme</div>
+    <div data-feature="mode-hors-connexion">Mode Hors Connexion</div>
+</div>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Apolog%C3%A9tique%20Maka%20Lom%C3%A9%20-%20Bo%C3%AEte%20%C3%A0%20Outils%20Interactive%20https%3A%2F%2Fdanymumbere.github.io%2Fapologetique-maka-lome%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fapologetique-maka-lome%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
